@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Granola Notes</string>
+
+    <!-- Navigation -->
+    <string name="nav_meetings">Meetings</string>
+    <string name="nav_record">Record</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Recording -->
+    <string name="start_recording">Start Recording</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="pause_recording">Pause Recording</string>
+    <string name="resume_recording">Resume Recording</string>
+    <string name="recording_notification_title">Recording Meeting</string>
+    <string name="recording_notification_text">Tap to return to app</string>
+
+    <!-- Meetings -->
+    <string name="meeting_title">Meeting Title</string>
+    <string name="no_meetings">No meetings yet</string>
+    <string name="meeting_duration">Duration: %s</string>
+    <string name="generate_summary">Generate Summary</string>
+    <string name="generating_summary">Generating summary…</string>
+    <string name="summary">Summary</string>
+    <string name="transcription">Transcription</string>
+    <string name="notes">Notes</string>
+    <string name="action_items">Action Items</string>
+
+    <!-- Permissions -->
+    <string name="permission_audio_required">Audio recording permission is required to record meetings</string>
+    <string name="permission_notification_required">Notification permission is required for recording</string>
+    <string name="grant_permission">Grant Permission</string>
+
+    <!-- Errors -->
+    <string name="error_recording_failed">Recording failed</string>
+    <string name="error_playback_failed">Playback failed</string>
+    <string name="error_summary_failed">Failed to generate summary</string>
+</resources>
